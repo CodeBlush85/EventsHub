@@ -1,0 +1,27 @@
+/* Reset spacing so layout behaves */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Full page height */
+html,
+body,
+#root {
+    height: 100%;
+}
+
+/* ===== React Datepicker ===== */
+.react-datepicker-wrapper {
+    width: 100% !important;
+    display: block !important;
+}
+
+.react-datepicker__input-container {
+    width: 100% !important;
+}
+
+.react-datepicker__input-container input {
+    width: 100% !important;
+}
